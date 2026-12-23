@@ -29,14 +29,14 @@ model:
     cls_dim: 15,
     num_heads: 16,
     group_size: 32,
-    num_group: 128,
+    num_group: 64,
     encoder_dims: 1024,
     decoder_depth: 4,
     rank: 36,
     local: 32,
   }
 
-npoints: 2048
+npoints: 1024
 total_bs: 64
 step_per_update: 1
 max_epoch: 50

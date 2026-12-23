@@ -67,7 +67,7 @@ For detailed directory structure and format instructions, please refer to [DATAS
 
 ### Data Preprocessing
 The system has built-in preprocessing scripts that automatically perform the following operations:
-1.  **Resampling**: Unifies the number of points (e.g., 10000 points).
+1.  **Resampling**: Unifies the number of points (e.g., 1024 points).
 2.  **Normalization**: Normalizes the point cloud to zero mean and unit variance.
 3.  **Format Conversion**: Generates `.dat` or `.h5` files required by the model.
 
